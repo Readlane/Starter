@@ -1,0 +1,40 @@
+---
+title: Components
+description: A few building blocks for clear, scannable pages
+---
+
+Keep pages short and plain, and reach for a component only when it helps the reader.
+
+## Expandable details
+
+<AccordionGroup>
+  <Accordion title="Accordion">
+    Use an accordion for optional detail, such as troubleshooting steps or long reference notes.
+  </Accordion>
+  <Accordion title="Steps">
+    Use numbered steps for a procedure that must be followed in order. See the Quickstart for an example.
+  </Accordion>
+</AccordionGroup>
+
+## For agents
+
+Your docs are available to assistants at these addresses:
+
+<Tabs>
+  <Tab title="llms.txt">
+    ```bash
+    curl https://your-site.readlane.site/llms.txt
+    ```
+  </Tab>
+  <Tab title="MCP">
+    ```json
+    {
+      "mcpServers": {
+        "your-site": {
+          "url": "https://your-site.readlane.site/mcp"
+        }
+      }
+    }
+    ```
+  </Tab>
+</Tabs>

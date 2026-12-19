@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" role="img" aria-label="Readlane">
+  <title>Readlane</title>
+  <defs>
+    <linearGradient id="rl-page-fill" x1="8" y1="2" x2="56" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6E91FF"/>
+      <stop offset="1" stop-color="#1F3FC7"/>
+    </linearGradient>
+    <linearGradient id="rl-dash-fill" x1="0" y1="20" x2="0" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6E91FF"/>
+      <stop offset="1" stop-color="#2F5BEA"/>
+    </linearGradient>
+    <!-- The road is a cut-out: white keeps the page, black removes it. Animate .rl-road to move or grow the road. -->
+    <mask id="rl-road-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64">
+      <rect width="64" height="64" fill="#fff"/>
+      <path class="rl-road" d="M17 64L30.6 21H33.4L47 64Z" fill="#000"/>
+    </mask>
+  </defs>
+  <g class="rl-mark">
+    <path class="rl-page" d="M16 0H41L64 23V48A16 16 0 0 1 48 64H16A16 16 0 0 1 0 48V16A16 16 0 0 1 16 0Z" fill="url(#rl-page-fill)" mask="url(#rl-road-cut)"/>
+    <path class="rl-fold" d="M41 0V15A8 8 0 0 0 49 23H64Z" fill="#C3D1FF"/>
+    <g class="rl-dashes" fill="url(#rl-dash-fill)">
+      <path class="rl-dash rl-dash-1" d="M31.4 26H32.6V30H31.4Z"/>
+      <path class="rl-dash rl-dash-2" d="M31.1 35H32.9V41H31.1Z"/>
+      <path class="rl-dash rl-dash-3" d="M30.7 47H33.3V56H30.7Z"/>
+    </g>
+  </g>
+</svg>

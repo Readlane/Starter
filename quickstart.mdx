@@ -1,0 +1,28 @@
+---
+title: Quickstart
+description: Preview, edit and publish your first change in a few minutes
+---
+
+This site lives in a Git repository: the `.mdx` pages and `docs.json` are plain files you edit in any editor. Replace this page with a quickstart for My Docs when you are ready, since readers see it too.
+
+## Publish your site
+
+<Steps>
+  <Step title="Connect the repository">
+    Sign in to Readlane, create a site and choose this repository. Readlane publishes it on your own address, such as `your-site.readlane.site`.
+  </Step>
+  <Step title="Preview while you write">
+    Run `npx @readlanehq/cli dev` in this folder and open the address it prints. Pages reload as you save.
+  </Step>
+  <Step title="Push to publish">
+    Commit and push. Every push to the default branch is published, and every pull request gets its own preview. The publish history keeps each version, so you can roll back at any time.
+  </Step>
+</Steps>
+
+<Tip>
+  Prefer writing in the browser? Open the site in the Readlane Studio, edit any page and publish from there. Your changes are committed back to this repository.
+</Tip>
+
+## Ready for agents
+
+Every site also serves `/llms.txt`, a Markdown copy of each page and a hosted MCP server, so assistants can read your docs without any extra setup.

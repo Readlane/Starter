@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="rl-fav-fill" x1="8" y1="2" x2="56" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6E91FF"/>
+      <stop offset="1" stop-color="#1F3FC7"/>
+    </linearGradient>
+  </defs>
+  <!-- Tab size: no centre dashes, the road is slightly wider so it stays open at 16px. -->
+  <path fill-rule="evenodd" d="M16 0H41L64 23V48A16 16 0 0 1 48 64H16A16 16 0 0 1 0 48V16A16 16 0 0 1 16 0Z M16 64L30.2 20H33.8L48 64Z" fill="url(#rl-fav-fill)"/>
+  <path d="M41 0V15A8 8 0 0 0 49 23H64Z" fill="#C3D1FF"/>
+</svg>

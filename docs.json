@@ -1,0 +1,43 @@
+{
+  "name": "My Docs",
+  "description": "Developer documentation, guides, and API reference for My Docs.",
+  "theme": "serene",
+  "colors": {
+    "primary": "#4F46E5"
+  },
+  "logo": {
+    "light": "/logo/mark.svg",
+    "dark": "/logo/mark.svg"
+  },
+  "favicon": "/favicon.svg",
+  "navbar": {
+    "logoSuffix": "My Docs"
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "index",
+              "quickstart",
+              {
+                "group": "Writing pages",
+                "pages": [
+                  "components"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "agent": {
+    "llmsTxt": true,
+    "markdownRoutes": true,
+    "mcp": true
+  }
+}
